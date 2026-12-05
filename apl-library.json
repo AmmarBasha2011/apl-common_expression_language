@@ -1,0 +1,20 @@
+{
+  "name": "common_expression_language",
+  "package": "common-expression-language",
+  "version": "1.0.0",
+  "title": "مكتبة common_expression_language — مكتبة cel للغة APL للغة APL",
+  "description": "مكتبة cel للغة APL. كلمات عربية للغة APL تلف حزمة cel.",
+  "entry": "common_expression_language_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "common-expression-language"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "common_expression_language"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-common_expression_language"
+}
